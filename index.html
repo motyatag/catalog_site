@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Каталог фильмов</title>
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header>
+        <div>
+          <h1 class="title">Каталог фильмов</h1>
+          <p class="subtitle">Карточки собираются из массива объектов через JavaScript.</p>
+        </div>
+        <div class="badge" id="counter">Загружается…</div>
+      </header>
+
+      <main>
+        <section class="grid" id="grid"></section>
+      </main>
+    </div>
+
+    <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal__dialog" role="document" aria-labelledby="modalTitle">
+        <div class="modal__top">
+          <img class="modal__img" id="modalImg" alt="" />
+          <div class="modal__content">
+            <h2 class="modal__title" id="modalTitle"></h2>
+            <div class="card__meta" id="modalMeta"></div>
+            <p class="modal__long" id="modalText"></p>
+          </div>
+        </div>
+        <div class="modal__footer">
+          <button class="btn-secondary" id="closeBtn" type="button">Закрыть</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
